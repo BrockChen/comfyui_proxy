@@ -1,0 +1,12 @@
+# Binaries
+bin/
+proxy
+
+# Config
+config.json
+
+# Go
+view/
+*.exe
+*.test
+*.prof
